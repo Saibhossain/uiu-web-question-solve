@@ -1,0 +1,233 @@
+/* Common Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff;
+}
+
+/* Navigation Bar */
+ .navbar {
+  display: flex;
+  align-items: flex-end; /* Align children to the bottom */
+  background: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 10px 10px;
+  position: relative;
+  min-height: 80px; /* Ensure enough vertical space */
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+  white-space: nowrap;
+  position: absolute;
+  left: 20px;
+  top: 10px; /* Position at top-left */
+}
+
+.logo span {
+  color: #d84400;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+  margin-left: 0; /* Start from far left */
+  align-self: flex-end; /* Align to bottom */
+}
+
+/* NEW: Right-aligned navigation */
+.nav-right {
+  position: absolute;
+  right: 20px;
+  top: 10px; /* Same as logo */
+  display: flex;
+  gap: 5px; /* Space between items */
+}
+
+.nav-links li {
+  margin-right: 10px;
+}
+
+.nav-links a,
+.nav-right a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  padding: 6px 10px;
+  display: inline-block;
+  position: relative;
+}
+
+/* Optional underline effect */
+.nav-links a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0;
+  height: 2px;
+  background-color: #d84400;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: #f9fafc;
+  background-color: #1d78f0;
+}
+
+.navbar .signup {
+  background: #ff4419;
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 5px;
+}
+/* Dropdown */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%; /* below the parent link */
+  left: 0;
+  background: #fff;
+  border: 1px solid #ddd;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  min-width: 150px;
+  z-index: 1000;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 8px 12px;
+  color: black;
+  text-decoration: none;
+}
+
+.dropdown-menu li a:hover {
+  background: #1d78f0;
+  color: #fff;
+}
+
+/* Show on hover */
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero h1 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.hero h3 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Services */
+.services {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 30px;
+  background: #eff1f3;
+}
+
+.card {
+  background: #fff;
+  border: 2px solid black;
+  border-radius: 6px;
+  width: 200px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 4px 4px 0px rgba(0,0,0,0.5);
+}
+
+.card h4 {
+  margin: 0 0 10px;
+}
+
+.price {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.price span {
+  font-size: 14px;
+  color: #555;
+}
+
+.card .btn {
+  background: #1d78f0;
+  border: none;
+  color: white;
+  font-weight: bold;
+  padding: 8px 12px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.card .btn:hover {
+  background: #1372aa;
+}
+
+.card small {
+  display: block;
+  margin-top: 8px;
+  font-size: 12px;
+  color: gray;
+}
+
+/* Templates Section */
+.templates {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.templates h2 {
+  color: #1d78f0;
+}
+
+.templates .link {
+  color: #1d78f0;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.templates .link:hover {
+  text-decoration: underline;
+}
+.underlined {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background: #1372aa;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
